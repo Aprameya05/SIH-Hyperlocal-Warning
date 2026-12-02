@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02 20:14 IST",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 00:07 IST",
   "alert_active": false,
   "peak_slot": 3,
-  "peak_probability": 0.01,
+  "peak_probability": 0.0,
   "model_version": "v5_temporal_v4_ensemble",
   "slots": [
     {
@@ -14,11 +14,11 @@
       "ts_predicted": false,
       "threshold": 0.24,
       "primary": false,
-      "source": "model_defaults",
+      "source": "gfs+upperair",
       "model_used": "nowcast_slot0_xgb_v6_temporal.pkl",
       "model_version": "v6_temporal",
       "fallback": true,
-      "fallback_reason": "28 of 64 model inputs are fixed climatological constants (no live station-observation source); no valid GFS row: inputs are hard-coded climatological defaults",
+      "fallback_reason": "28 of 64 model inputs are fixed climatological constants (no live station-observation source)",
       "defaulted_inputs": [
         "MAX",
         "MIN",
@@ -50,23 +50,23 @@
         "monsoon_break_flag"
       ],
       "evaluation_ref": null,
-      "raw_probability": 0.0047,
-      "cape": 0.0,
-      "k_index": 30.0,
-      "lifted_index": -2.0,
-      "totals_totals": 44.0,
+      "raw_probability": 0.002,
+      "cape": 34.0,
+      "k_index": 34.9,
+      "lifted_index": 1.78,
+      "totals_totals": 39.1,
       "regime_adjustment": 1.0,
       "lead_time": {
-        "available": false,
-        "hours": null,
-        "valid_from": "2026-12-01T18:30:00+00:00",
-        "valid_to": "2026-12-02T00:29:59+00:00",
-        "reference_time": null,
-        "source_cycle": null,
-        "source_fhour": null,
-        "reason": "reference_time unavailable (no valid GFS fetched_at_utc for this run)",
-        "clipped": false,
-        "acquisition_lead_hours": null,
+        "available": true,
+        "hours": 0.0,
+        "valid_from": "2026-12-02T18:30:00+00:00",
+        "valid_to": "2026-12-03T00:29:59+00:00",
+        "reference_time": "2026-12-02T18:33:00+00:00",
+        "source_cycle": "2026-12-02 12Z f012",
+        "source_fhour": 12,
+        "reason": "reference_time falls inside or after the slot window (late/current-slot run) -- lead time clipped to 0, not reported negative",
+        "clipped": true,
+        "acquisition_lead_hours": 0.0,
         "hours_semantics": "LEGACY_ACQUISITION_LEAD_NOT_OPERATIONAL",
         "operational_lead_hours": null,
         "operational_lead_status": "UNAVAILABLE_NO_AVAILABILITY_TIME"
@@ -82,7 +82,7 @@
       "slot": 1,
       "label": "Morning",
       "time": "0601-1200 IST",
-      "ts_probability": 0.0213,
+      "ts_probability": 0.0118,
       "ts_predicted": false,
       "threshold": 0.15,
       "primary": false,
@@ -122,32 +122,32 @@
         "monsoon_break_flag"
       ],
       "evaluation_ref": null,
-      "raw_probability": 0.0074,
+      "raw_probability": 0.0036,
       "cape": 0.0,
-      "k_index": 21.4,
-      "lifted_index": 4.95,
-      "totals_totals": 36.7,
+      "k_index": 29.1,
+      "lifted_index": 4.34,
+      "totals_totals": 36.0,
       "regime_adjustment": 1.0,
       "lead_time": {
-        "available": false,
-        "hours": null,
-        "valid_from": "2026-12-02T00:30:00+00:00",
-        "valid_to": "2026-12-02T06:29:59+00:00",
-        "reference_time": null,
-        "source_cycle": null,
-        "source_fhour": null,
-        "reason": "reference_time unavailable (no valid GFS fetched_at_utc for this run)",
+        "available": true,
+        "hours": 5.95,
+        "valid_from": "2026-12-03T00:30:00+00:00",
+        "valid_to": "2026-12-03T06:29:59+00:00",
+        "reference_time": "2026-12-02T18:33:00+00:00",
+        "source_cycle": "2026-12-02 12Z f012",
+        "source_fhour": 12,
+        "reason": "lead_time = valid_from - reference_time (GFS fetch time)",
         "clipped": false,
-        "acquisition_lead_hours": null,
+        "acquisition_lead_hours": 5.95,
         "hours_semantics": "LEGACY_ACQUISITION_LEAD_NOT_OPERATIONAL",
         "operational_lead_hours": null,
         "operational_lead_status": "UNAVAILABLE_NO_AVAILABILITY_TIME"
       },
       "cb_probability": null,
       "ff_probability": null,
-      "prob_delta": 0.0,
+      "prob_delta": -0.0095,
       "trend": "stable",
-      "trend_diff": 0.0,
+      "trend_diff": -0.009,
       "prev_probability": 0.021
     },
     {
@@ -158,11 +158,11 @@
       "ts_predicted": false,
       "threshold": 0.16,
       "primary": true,
-      "source": "model_defaults",
+      "source": "gfs",
       "model_used": "nowcast_slot2_xgb_v6_temporal.pkl",
       "model_version": "v6_temporal",
       "fallback": true,
-      "fallback_reason": "28 of 64 model inputs are fixed climatological constants (no live station-observation source); no valid GFS row: inputs are hard-coded climatological defaults",
+      "fallback_reason": "28 of 64 model inputs are fixed climatological constants (no live station-observation source)",
       "defaulted_inputs": [
         "MAX",
         "MIN",
@@ -194,23 +194,23 @@
         "monsoon_break_flag"
       ],
       "evaluation_ref": null,
-      "raw_probability": 0.0014,
+      "raw_probability": 0.0007,
       "cape": 0.0,
-      "k_index": 30.0,
-      "lifted_index": -2.0,
-      "totals_totals": 44.0,
+      "k_index": 29.1,
+      "lifted_index": 4.34,
+      "totals_totals": 36.0,
       "regime_adjustment": 1.0,
       "lead_time": {
-        "available": false,
-        "hours": null,
-        "valid_from": "2026-12-02T06:30:00+00:00",
-        "valid_to": "2026-12-02T12:29:59+00:00",
-        "reference_time": null,
-        "source_cycle": null,
-        "source_fhour": null,
-        "reason": "reference_time unavailable (no valid GFS fetched_at_utc for this run)",
+        "available": true,
+        "hours": 11.95,
+        "valid_from": "2026-12-03T06:30:00+00:00",
+        "valid_to": "2026-12-03T12:29:59+00:00",
+        "reference_time": "2026-12-02T18:33:00+00:00",
+        "source_cycle": "2026-12-02 12Z f012",
+        "source_fhour": 12,
+        "reason": "lead_time = valid_from - reference_time (GFS fetch time)",
         "clipped": false,
-        "acquisition_lead_hours": null,
+        "acquisition_lead_hours": 11.95,
         "hours_semantics": "LEGACY_ACQUISITION_LEAD_NOT_OPERATIONAL",
         "operational_lead_hours": null,
         "operational_lead_status": "UNAVAILABLE_NO_AVAILABILITY_TIME"
@@ -226,94 +226,81 @@
       "slot": 3,
       "label": "Evening",
       "time": "1801-2400 IST",
-      "ts_probability": 0.01,
+      "ts_probability": 0.0,
       "ts_predicted": false,
       "threshold": 0.23923074803692132,
       "primary": false,
-      "source": "gfs+upperair",
+      "source": "gfs",
       "model_used": "nowcast_slot3_xgb_v7_live_inputs.pkl",
       "model_version": "v7_live_inputs",
       "fallback": false,
       "fallback_reason": null,
       "defaulted_inputs": [],
       "evaluation_ref": "models/station_live_inputs_evaluation.json",
-      "raw_probability": 0.0323,
-      "cape": 120.0,
-      "k_index": 33.2,
-      "lifted_index": 0.55,
-      "totals_totals": 41.6,
+      "raw_probability": 0.0031,
+      "cape": 0.0,
+      "k_index": 29.1,
+      "lifted_index": 4.34,
+      "totals_totals": 36.0,
       "regime_adjustment": 1.0,
       "lead_time": {
-        "available": false,
-        "hours": null,
-        "valid_from": "2026-12-02T12:30:00+00:00",
-        "valid_to": "2026-12-02T18:29:59+00:00",
-        "reference_time": null,
-        "source_cycle": null,
-        "source_fhour": null,
-        "reason": "reference_time unavailable (no valid GFS fetched_at_utc for this run)",
+        "available": true,
+        "hours": 17.95,
+        "valid_from": "2026-12-03T12:30:00+00:00",
+        "valid_to": "2026-12-03T18:29:59+00:00",
+        "reference_time": "2026-12-02T18:33:00+00:00",
+        "source_cycle": "2026-12-02 12Z f012",
+        "source_fhour": 12,
+        "reason": "lead_time = valid_from - reference_time (GFS fetch time)",
         "clipped": false,
-        "acquisition_lead_hours": null,
+        "acquisition_lead_hours": 17.95,
         "hours_semantics": "LEGACY_ACQUISITION_LEAD_NOT_OPERATIONAL",
         "operational_lead_hours": null,
         "operational_lead_status": "UNAVAILABLE_NO_AVAILABILITY_TIME"
       },
       "cb_probability": null,
       "ff_probability": null,
-      "prob_delta": 0.0,
+      "prob_delta": -0.01,
       "trend": "stable",
-      "trend_diff": 0.0,
+      "trend_diff": -0.01,
       "prev_probability": 0.01
     }
   ],
   "met_parameters": {
     "ua_cape_jkg": 0.0,
     "ua_cape_raw": 0.0,
-    "ua_k_index": 30.0,
-    "ua_lifted_index": -2.0,
-    "ua_totals_totals": 44.0,
-    "ERA5_u_500hPa": -1.10505615234375,
-    "ERA5_v_500hPa": -1.0472216796875,
-    "ERA5_u_850hPa": -7.04694580078125,
-    "ERA5_v_850hPa": -0.09436264038085938,
+    "ua_k_index": 29.1,
+    "ua_lifted_index": 4.34,
+    "ua_totals_totals": 36.0,
+    "ERA5_u_500hPa": -3.0389453125,
+    "ERA5_v_500hPa": -3.76955078125,
+    "ERA5_u_850hPa": -10.6754931640625,
+    "ERA5_v_850hPa": 0.842958984375,
     "instability_level": "Stable",
-    "iwv_mm": 34.22,
-    "ctt_drop_rate_c_per_h": -0.51,
+    "iwv_mm": 27.81,
+    "ctt_drop_rate_c_per_h": null,
     "iwv_category": "LOW",
     "iwv_threshold_mm": 55.0,
-    "iwv_pct_of_threshold": 0.622,
+    "iwv_pct_of_threshold": 0.506,
     "iwv_source": "GFS PRECIP_WATER (model-derived precipitable water, not satellite-observed IWV)"
   },
   "satellite": {
     "himawari9": {
-      "timestamp_utc": "2026-12-02T14:30:00",
-      "timestamp_ist": "2026-12-02T20:00:00",
-      "vobl_bt_celsius": 9.38,
-      "min_bt_50km": 1.59,
-      "mean_bt_50km": 9.03,
+      "timestamp_utc": "2026-12-02T18:30:00",
+      "timestamp_ist": "2026-12-03T00:00:00",
+      "vobl_bt_celsius": 11.77,
+      "min_bt_50km": 3.16,
+      "mean_bt_50km": 9.47,
       "cold_pixels_count": 0,
       "storm_detected": false,
       "alert_level": "GREEN",
       "nearest_pixel_dist_km": null,
       "threshold_celsius": -40.0,
-      "bt_trend_1h": -0.51,
+      "bt_trend_1h": null,
       "data_source": "Himawari-9 Band 13 (10.4\u00b5m) via NOAA AWS S3",
       "available": true
     },
     "history": [
-      {
-        "timestamp_utc": "2026-12-01T07:50:00",
-        "timestamp_ist": "2026-12-01T13:20:00",
-        "vobl_bt_celsius": 22.48,
-        "min_bt_50km": 15.65,
-        "mean_bt_50km": 20.29,
-        "cold_pixels_count": 0,
-        "storm_detected": false,
-        "nearest_pixel_dist_km": null,
-        "threshold_celsius": -40.0,
-        "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
-        "bt_trend_1h": 1.35
-      },
       {
         "timestamp_utc": "2026-12-01T12:10:00",
         "timestamp_ist": "2026-12-01T17:40:00",
@@ -378,66 +365,67 @@
         "threshold_celsius": -40.0,
         "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
         "bt_trend_1h": -0.51
+      },
+      {
+        "timestamp_utc": "2026-12-02T18:30:00",
+        "timestamp_ist": "2026-12-03T00:00:00",
+        "vobl_bt_celsius": 11.77,
+        "min_bt_50km": 3.16,
+        "mean_bt_50km": 9.47,
+        "cold_pixels_count": 0,
+        "storm_detected": false,
+        "nearest_pixel_dist_km": null,
+        "threshold_celsius": -40.0,
+        "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
+        "bt_trend_1h": null
       }
     ]
   },
-  "gfs_tmax_c": 33.9,
-  "gfs_tmin_c": 21.9,
+  "gfs_tmax_c": 25.8,
+  "gfs_tmin_c": 19.1,
   "gfs_rainfall_mm": 0.0,
-  "gfs_valid_date": "02 Dec 2026",
-  "gfs_cycle": "N/A",
+  "gfs_valid_date": "03 Dec 2026",
+  "gfs_cycle": "2026-12-02 12Z f012",
   "convective_initiation": {
-    "instability_score": 23.8,
-    "initiation_status": "POST-CONVECTIVE",
-    "initiation_message": "Next peak window in 16.8h (tomorrow 1300 IST)",
+    "instability_score": 13.7,
+    "initiation_status": "PRE-CONVECTIVE",
+    "initiation_message": "Peak convective window in 12.9h (1300\u20131800 IST)",
     "initiation_risk": "MINIMAL",
-    "hours_to_peak": 16.8,
-    "cape_now": 120.0,
-    "ki_now": 33.2,
-    "li_now": 0.55,
-    "tt_now": 41.61,
-    "srh_0_3km": null,
-    "ehi": null,
-    "brn": null,
-    "cape_tendency_jkgh": null,
-    "cape_trend": "UNAVAILABLE",
+    "hours_to_peak": 12.9,
+    "cape_now": 0.0,
+    "ki_now": 29.14,
+    "li_now": 4.34,
+    "tt_now": 35.98,
+    "srh_0_3km": -26.49,
+    "ehi": 0.0,
+    "brn": 0.0,
+    "cape_tendency_jkgh": -8.8,
+    "cape_trend": "STEADY",
     "monsoon_regime": "NEUTRAL",
     "regime_thresh_factor": 1.0,
     "peak_window_ist": "1300\u20131800 IST",
-    "computed_at": "2026-12-02 20:14 IST"
+    "computed_at": "2026-12-03 00:07 IST"
   },
   "multiday_outlook": [
     {
-      "date": "2026-12-02",
-      "day_label": "Tomorrow",
-      "cape": 253.0,
-      "k_index": 36.44,
-      "lifted_index": -0.18,
-      "totals_totals": 42.3,
-      "instability_score": 32.6,
-      "ts_probability_slot2": 0.196,
-      "risk_level": "LOW",
-      "peak_window": "1300\u20131800 IST"
-    },
-    {
       "date": "2026-12-03",
       "day_label": "Tomorrow",
-      "cape": 0.0,
-      "k_index": 28.22,
-      "lifted_index": 2.14,
-      "totals_totals": 37.82,
-      "instability_score": 12.3,
-      "ts_probability_slot2": 0.074,
+      "cape": 15.0,
+      "k_index": 23.97,
+      "lifted_index": 2.34,
+      "totals_totals": 39.17,
+      "instability_score": 6.3,
+      "ts_probability_slot2": 0.038,
       "risk_level": "MINIMAL",
       "peak_window": "1300\u20131800 IST"
     },
     {
       "date": "2026-12-04",
       "day_label": "Day+2",
-      "cape": 0.0,
-      "k_index": 18.9,
-      "lifted_index": 2.57,
-      "totals_totals": 37.67,
+      "cape": 2.0,
+      "k_index": 19.94,
+      "lifted_index": 2.94,
+      "totals_totals": 38.84,
       "instability_score": 0.0,
       "ts_probability_slot2": 0.0,
       "risk_level": "MINIMAL",
@@ -466,7 +454,7 @@
       "3": null
     },
     "mean_flood_susceptibility_top10pct": 0.874,
-    "iwv_terrain_compound_factor": 0.105,
+    "iwv_terrain_compound_factor": 0.0,
     "high_risk_zones": [
       {
         "lat": 13.91,
@@ -526,7 +514,7 @@
       }
     ],
     "data_file": "data/blr_terrain.json",
-    "computed_at": "2026-12-02 20:14 IST"
+    "computed_at": "2026-12-03 00:07 IST"
   },
   "hazard_summary": {
     "cloudburst": {
@@ -561,56 +549,56 @@
   "analogs": {
     "top_5": [
       {
-        "date": "2018-12-28",
-        "cape": 102.8,
-        "k_index": 34.4,
-        "lifted_index": -0.91,
+        "date": "2015-01-23",
+        "cape": 0.0,
+        "k_index": 29.2,
+        "lifted_index": 4.47,
+        "thunderstorm": false,
+        "month": 1
+      },
+      {
+        "date": "2018-12-14",
+        "cape": 4.2,
+        "k_index": 29.6,
+        "lifted_index": 4.35,
         "thunderstorm": false,
         "month": 12
       },
       {
-        "date": "2015-11-09",
-        "cape": 162.1,
-        "k_index": 34.7,
-        "lifted_index": -0.58,
+        "date": "2024-01-18",
+        "cape": 8.5,
+        "k_index": 29.1,
+        "lifted_index": 4.17,
         "thunderstorm": false,
-        "month": 11
+        "month": 1
       },
       {
-        "date": "2018-11-21",
-        "cape": 44.5,
-        "k_index": 34.5,
-        "lifted_index": 0.06,
+        "date": "2017-01-10",
+        "cape": 0.0,
+        "k_index": 28.3,
+        "lifted_index": 3.98,
         "thunderstorm": false,
-        "month": 11
+        "month": 1
       },
       {
-        "date": "2022-12-10",
-        "cape": 61.4,
-        "k_index": 35.8,
-        "lifted_index": 1.22,
+        "date": "2016-01-18",
+        "cape": 7.6,
+        "k_index": 29.8,
+        "lifted_index": 4.12,
         "thunderstorm": false,
-        "month": 12
-      },
-      {
-        "date": "2015-11-17",
-        "cape": 23.2,
-        "k_index": 33.5,
-        "lifted_index": 0.32,
-        "thunderstorm": false,
-        "month": 11
+        "month": 1
       }
     ],
     "ts_rate": 0.0,
-    "query_cape": 120.0,
-    "query_ki": 33.2,
-    "query_li": 0.55,
-    "computed_at": "2026-12-02 20:14 IST"
+    "query_cape": 0.0,
+    "query_ki": 29.14,
+    "query_li": 4.34,
+    "computed_at": "2026-12-03 00:07 IST"
   },
   "airport_impact": {
     "total_departures_today": 143,
-    "total_disrupted_est": 1,
-    "disruption_pct": 0.7,
+    "total_disrupted_est": 0,
+    "disruption_pct": 0.0,
     "overall_risk": "MINIMAL",
     "disruption_factor": 0.6,
     "slots": [
@@ -625,10 +613,10 @@
       {
         "slot": 1,
         "label": "Morning",
-        "ts_probability": 0.0213,
+        "ts_probability": 0.0118,
         "departures": 45,
-        "disrupted_est": 1,
-        "impact_pct": 1.3
+        "disrupted_est": 0,
+        "impact_pct": 0.7
       },
       {
         "slot": 2,
@@ -641,26 +629,26 @@
       {
         "slot": 3,
         "label": "Evening",
-        "ts_probability": 0.01,
+        "ts_probability": 0,
         "departures": 38,
         "disrupted_est": 0,
-        "impact_pct": 0.6
+        "impact_pct": 0.0
       }
     ],
-    "computed_at": "2026-12-02 20:14 IST"
+    "computed_at": "2026-12-03 00:07 IST"
   },
   "synoptic_regime": {
-    "regime_id": "R4",
-    "regime_name": "Strong Solar Heating",
-    "ts_rate": 9.8,
-    "auroc": 0.9,
-    "description": "Strong surface heating with mid-level moisture",
-    "color": "orange",
-    "cape_used": 120.0,
-    "ki_used": 33.2,
-    "t2m_c": 28.0,
+    "regime_id": "R1",
+    "regime_name": "Hot Pre-Monsoon / Stable",
+    "ts_rate": 1.2,
+    "auroc": 1.0,
+    "description": "Dry thermal low baseline, low storm occurrence",
+    "color": "green",
+    "cape_used": 0.0,
+    "ki_used": 29.14,
+    "t2m_c": 19.1,
     "month": 12,
-    "computed_at": "2026-12-02 20:14 IST"
+    "computed_at": "2026-12-03 00:07 IST"
   },
   "verification": {
     "pod": 0.0,
@@ -814,7 +802,7 @@
         "wet_bulb_potential_temp"
       ],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-02 19:24 IST"
+      "computed_at": "2026-12-02 20:14 IST"
     },
     "1": {
       "slot": 1,
@@ -928,7 +916,7 @@
         "wet_bulb_potential_temp"
       ],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-02 19:24 IST"
+      "computed_at": "2026-12-02 20:14 IST"
     },
     "2": {
       "slot": 2,
@@ -1042,7 +1030,7 @@
         "wet_bulb_potential_temp"
       ],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-02 19:24 IST"
+      "computed_at": "2026-12-02 20:14 IST"
     },
     "3": {
       "slot": 3,
@@ -1127,17 +1115,17 @@
       ],
       "defaulted_features_excluded": [],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-02 19:24 IST"
+      "computed_at": "2026-12-02 20:14 IST"
     }
   },
   "metar": {
     "station": "VOBL",
-    "obs_time": "2026-12-02T14:30:00.000Z",
+    "obs_time": "2026-12-02T18:00:00.000Z",
     "temp_c": 21,
     "dewpoint_c": 19,
     "rh_pct": 88.4,
-    "wind_dir": 40,
-    "wind_speed_kt": 9,
+    "wind_dir": 90,
+    "wind_speed_kt": 10,
     "wind_gust_kt": null,
     "visibility_sm": 3.73,
     "visibility_km": 6.0,
@@ -1146,38 +1134,38 @@
     "wx_string": "",
     "sky_cover": [
       {
-        "cover": "SCT",
-        "base_ft": 1200
+        "cover": "FEW",
+        "base_ft": 1000
       }
     ],
     "thunderstorm_present": false,
-    "raw": "METAR VOBL 021430Z 04009KT 6000 SCT012 21/19 Q1021 NOSIG",
-    "fetched_utc": "2026-12-02T14:44:29Z"
+    "raw": "METAR VOBL 021800Z 09010KT 6000 FEW010 21/19 Q1021 NOSIG",
+    "fetched_utc": "2026-12-02T18:37:31Z"
   },
   "sigmet_bulletin": null,
   "pipeline_health": {
-    "generated_at_utc": "2026-12-02T14:44:30Z",
-    "generated_at_ist": "2026-12-02 20:14 IST",
+    "generated_at_utc": "2026-12-02T18:37:32Z",
+    "generated_at_ist": "2026-12-03 00:07 IST",
     "components": {
       "gfs": {
-        "status": "MISSING",
-        "cycle": "N/A",
-        "fetched_utc": "",
-        "staleness": "UNKNOWN",
-        "rows": 0
+        "status": "OK",
+        "cycle": "2026-12-02 12Z f012",
+        "fetched_utc": "2026-12-02 18:33",
+        "staleness": "FRESH",
+        "rows": 1
       },
       "himawari9": {
         "status": "OK",
-        "timestamp_utc": "2026-12-02T14:30:00",
+        "timestamp_utc": "2026-12-02T18:30:00",
         "storm_detected": false,
-        "min_bt_50km": 1.59,
+        "min_bt_50km": 3.16,
         "staleness": "UNKNOWN"
       },
       "upper_air": {
         "status": "OK",
         "slots_available": [
-          1,
-          3
+          0,
+          1
         ],
         "n_slots": 2
       },
