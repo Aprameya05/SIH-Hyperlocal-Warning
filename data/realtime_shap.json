@@ -3,80 +3,80 @@
     "slot": 0,
     "available": true,
     "model_used": "nowcast_slot0_xgb_v6_temporal.pkl",
-    "prob": 0.0032,
+    "prob": 0.004,
     "threshold": 0.12,
     "base_value": 2.3716,
     "top_features": [
       {
         "feature": "CAPE",
-        "shap": -0.91836,
+        "shap": -0.90256,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "K_INDEX",
-        "shap": -0.83476,
-        "value": -13.4596,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "TOTALS_TOTALS",
-        "shap": -0.74637,
-        "value": 35.1272,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "ERA5_u_700hPa",
-        "shap": -0.72863,
-        "value": -5.3634,
+        "shap": -0.86655,
+        "value": -7.5715,
         "direction": "decreases_risk"
       },
       {
         "feature": "LIFTED_INDEX",
-        "shap": -0.69719,
-        "value": 4.8528,
+        "shap": -0.76659,
+        "value": 4.6512,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_T2M",
-        "shap": -0.48324,
-        "value": 291.1333,
+        "feature": "TOTALS_TOTALS",
+        "shap": -0.68031,
+        "value": 35.1052,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_u_700hPa",
+        "shap": -0.50531,
+        "value": -4.2168,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_q_500hPa",
-        "shap": -0.4518,
+        "shap": -0.44788,
         "value": 0.0006,
         "direction": "decreases_risk"
       },
       {
         "feature": "slot_month_clim",
-        "shap": -0.34785,
+        "shap": -0.33012,
         "value": 0.02,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_SP",
-        "shap": -0.29813,
-        "value": 91612.4313,
+        "feature": "PRECIP_WATER",
+        "shap": -0.31684,
+        "value": 14.4288,
         "direction": "decreases_risk"
       },
       {
-        "feature": "PRECIP_WATER",
-        "shap": -0.2616,
-        "value": 14.5606,
+        "feature": "ERA5_SP",
+        "shap": -0.30465,
+        "value": 91793.1438,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_q_700hPa",
-        "shap": -0.22319,
-        "value": 0.0004,
+        "shap": -0.22032,
+        "value": 0.0007,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_v_850hPa",
-        "shap": 0.20586,
-        "value": -4.762,
+        "shap": 0.21468,
+        "value": -2.9005,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "ERA5_t_700hPa",
+        "shap": 0.15352,
+        "value": 286.0068,
         "direction": "increases_risk"
       }
     ],
@@ -111,86 +111,86 @@
       "wet_bulb_potential_temp"
     ],
     "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-    "computed_at": "2026-12-06 05:05 IST"
+    "computed_at": "2026-12-06 09:55 IST"
   },
   "1": {
     "slot": 1,
     "available": true,
     "model_used": "nowcast_slot1_xgb_v6_temporal.pkl",
-    "prob": 0.0009,
+    "prob": 0.0007,
     "threshold": 0.1,
     "base_value": 3.7014,
     "top_features": [
       {
         "feature": "ERA5_u_700hPa",
-        "shap": -1.10737,
-        "value": -5.3634,
+        "shap": -1.08033,
+        "value": -4.2168,
         "direction": "decreases_risk"
       },
       {
         "feature": "CAPE",
-        "shap": -0.86849,
+        "shap": -0.80047,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "TOTALS_TOTALS",
         "shap": -0.62028,
-        "value": 35.1272,
+        "value": 35.1052,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_CAPE",
-        "shap": -0.55668,
+        "shap": -0.54314,
         "value": 0.0,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_v_500hPa",
+        "shap": -0.5254,
+        "value": -3.8458,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_t_500hPa",
         "shap": -0.52062,
-        "value": 269.1968,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "ERA5_v_500hPa",
-        "shap": -0.50983,
-        "value": -4.6229,
+        "value": 269.3053,
         "direction": "decreases_risk"
       },
       {
         "feature": "K_INDEX",
         "shap": -0.47168,
-        "value": -13.4596,
+        "value": -7.5715,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_v_700hPa",
+        "shap": -0.38874,
+        "value": -1.7303,
         "direction": "decreases_risk"
       },
       {
         "feature": "PRECIP_WATER",
         "shap": -0.32458,
-        "value": 14.5606,
+        "value": 14.4288,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_SP",
-        "shap": -0.26317,
-        "value": 91612.4313,
+        "shap": -0.26178,
+        "value": 91793.1438,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_U10",
         "shap": 0.26054,
-        "value": -1.8567,
+        "value": -1.8553,
         "direction": "increases_risk"
       },
       {
         "feature": "ERA5_u_850hPa",
-        "shap": -0.23826,
-        "value": -3.815,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "ERA5_T2M",
-        "shap": -0.18035,
-        "value": 291.1333,
+        "shap": -0.24355,
+        "value": -2.469,
         "direction": "decreases_risk"
       }
     ],
@@ -225,86 +225,86 @@
       "wet_bulb_potential_temp"
     ],
     "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-    "computed_at": "2026-12-06 05:05 IST"
+    "computed_at": "2026-12-06 09:55 IST"
   },
   "2": {
     "slot": 2,
     "available": true,
     "model_used": "nowcast_slot2_xgb_v6_temporal.pkl",
-    "prob": 0.0015,
+    "prob": 0.0007,
     "threshold": 0.13,
     "base_value": 1.4007,
     "top_features": [
       {
         "feature": "K_INDEX",
-        "shap": -1.22466,
-        "value": -13.4596,
+        "shap": -1.22313,
+        "value": -7.5715,
         "direction": "decreases_risk"
       },
       {
         "feature": "CAPE",
-        "shap": -1.08757,
+        "shap": -1.04094,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "TOTALS_TOTALS",
-        "shap": -0.88949,
-        "value": 35.1272,
+        "shap": -0.88428,
+        "value": 35.1052,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_T2M",
-        "shap": 0.7966,
-        "value": 291.1333,
-        "direction": "increases_risk"
-      },
-      {
         "feature": "ERA5_CAPE",
-        "shap": -0.45768,
+        "shap": -0.46097,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "PRECIP_WATER",
-        "shap": -0.40467,
-        "value": 14.5606,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "ERA5_q_500hPa",
-        "shap": -0.34765,
-        "value": 0.0006,
+        "shap": -0.41057,
+        "value": 14.4288,
         "direction": "decreases_risk"
       },
       {
         "feature": "LIFTED_INDEX",
-        "shap": -0.33494,
-        "value": 4.8528,
+        "shap": -0.33362,
+        "value": 4.6512,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_q_500hPa",
+        "shap": -0.31472,
+        "value": 0.0006,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "DOY_sin",
+        "shap": -0.27426,
+        "value": -0.4172,
         "direction": "decreases_risk"
       },
       {
         "feature": "doy_cos",
-        "shap": -0.28702,
+        "shap": -0.26384,
         "value": 0.9088,
         "direction": "decreases_risk"
       },
       {
         "feature": "DOY_cos",
-        "shap": -0.25923,
+        "shap": -0.24287,
         "value": 0.9088,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_v_700hPa",
-        "shap": -0.24861,
-        "value": -0.501,
+        "feature": "doy",
+        "shap": -0.23187,
+        "value": 340.0,
         "direction": "decreases_risk"
       },
       {
-        "feature": "DOY_sin",
-        "shap": -0.21355,
-        "value": -0.4172,
+        "feature": "ERA5_U10",
+        "shap": -0.22968,
+        "value": -1.8553,
         "direction": "decreases_risk"
       }
     ],
@@ -339,69 +339,69 @@
       "wet_bulb_potential_temp"
     ],
     "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-    "computed_at": "2026-12-06 05:05 IST"
+    "computed_at": "2026-12-06 09:55 IST"
   },
   "3": {
     "slot": 3,
     "available": true,
     "model_used": "nowcast_slot3_xgb_v7_live_inputs.pkl",
-    "prob": 0.0079,
+    "prob": 0.006,
     "threshold": 0.23923074803692132,
     "base_value": -0.2164,
     "top_features": [
       {
         "feature": "K_INDEX",
-        "shap": -1.28397,
-        "value": -13.4596,
+        "shap": -1.20227,
+        "value": -7.5715,
         "direction": "decreases_risk"
       },
       {
         "feature": "CAPE",
-        "shap": -0.74113,
+        "shap": -0.75406,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "TOTALS_TOTALS",
-        "shap": -0.73007,
-        "value": 35.1272,
+        "shap": -0.72751,
+        "value": 35.1052,
         "direction": "decreases_risk"
       },
       {
         "feature": "LIFTED_INDEX",
-        "shap": -0.69292,
-        "value": 4.8528,
+        "shap": -0.6205,
+        "value": 4.6512,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_CAPE",
-        "shap": -0.54613,
+        "shap": -0.49591,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_q_850hPa",
-        "shap": -0.3015,
-        "value": 0.0092,
-        "direction": "decreases_risk"
-      },
-      {
         "feature": "ERA5_q_700hPa",
-        "shap": -0.29295,
-        "value": 0.0004,
+        "shap": -0.31022,
+        "value": 0.0007,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_U10",
-        "shap": 0.29159,
-        "value": -1.8567,
+        "shap": 0.30249,
+        "value": -1.8553,
         "direction": "increases_risk"
       },
       {
+        "feature": "ERA5_q_850hPa",
+        "shap": -0.23648,
+        "value": 0.0088,
+        "direction": "decreases_risk"
+      },
+      {
         "feature": "ERA5_T2M",
-        "shap": 0.1678,
-        "value": 291.1333,
-        "direction": "increases_risk"
+        "shap": -0.1882,
+        "value": 298.9275,
+        "direction": "decreases_risk"
       },
       {
         "feature": "DOY_cos",
@@ -410,20 +410,20 @@
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_V10",
-        "shap": 0.12129,
-        "value": -1.1282,
-        "direction": "increases_risk"
-      },
-      {
         "feature": "doy",
-        "shap": -0.11783,
+        "shap": -0.13654,
         "value": 340.0,
         "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_V10",
+        "shap": 0.13463,
+        "value": -2.4664,
+        "direction": "increases_risk"
       }
     ],
     "defaulted_features_excluded": [],
     "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-    "computed_at": "2026-12-06 05:05 IST"
+    "computed_at": "2026-12-06 09:55 IST"
   }
 }
