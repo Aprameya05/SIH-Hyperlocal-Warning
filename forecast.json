@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 14:17 IST",
+  "generated_at": "2026-12-11 17:56 IST",
   "alert_active": false,
   "peak_slot": 3,
   "peak_probability": 0.0,
@@ -61,7 +61,7 @@
         "hours": 0.0,
         "valid_from": "2026-12-10T18:30:00+00:00",
         "valid_to": "2026-12-11T00:29:59+00:00",
-        "reference_time": "2026-12-11T08:42:00+00:00",
+        "reference_time": "2026-12-11T12:21:00+00:00",
         "source_cycle": "2026-12-11 00Z f012",
         "source_fhour": 12,
         "reason": "reference_time falls inside or after the slot window (late/current-slot run) -- lead time clipped to 0, not reported negative",
@@ -133,7 +133,7 @@
         "hours": 0.0,
         "valid_from": "2026-12-11T00:30:00+00:00",
         "valid_to": "2026-12-11T06:29:59+00:00",
-        "reference_time": "2026-12-11T08:42:00+00:00",
+        "reference_time": "2026-12-11T12:21:00+00:00",
         "source_cycle": "2026-12-11 00Z f012",
         "source_fhour": 12,
         "reason": "reference_time falls inside or after the slot window (late/current-slot run) -- lead time clipped to 0, not reported negative",
@@ -205,7 +205,7 @@
         "hours": 0.0,
         "valid_from": "2026-12-11T06:30:00+00:00",
         "valid_to": "2026-12-11T12:29:59+00:00",
-        "reference_time": "2026-12-11T08:42:00+00:00",
+        "reference_time": "2026-12-11T12:21:00+00:00",
         "source_cycle": "2026-12-11 00Z f012",
         "source_fhour": 12,
         "reason": "reference_time falls inside or after the slot window (late/current-slot run) -- lead time clipped to 0, not reported negative",
@@ -245,15 +245,15 @@
       "regime_adjustment": 1.0,
       "lead_time": {
         "available": true,
-        "hours": 3.8,
+        "hours": 0.15,
         "valid_from": "2026-12-11T12:30:00+00:00",
         "valid_to": "2026-12-11T18:29:59+00:00",
-        "reference_time": "2026-12-11T08:42:00+00:00",
+        "reference_time": "2026-12-11T12:21:00+00:00",
         "source_cycle": "2026-12-11 00Z f012",
         "source_fhour": 12,
         "reason": "lead_time = valid_from - reference_time (GFS fetch time)",
         "clipped": false,
-        "acquisition_lead_hours": 3.8,
+        "acquisition_lead_hours": 0.15,
         "hours_semantics": "LEGACY_ACQUISITION_LEAD_NOT_OPERATIONAL",
         "operational_lead_hours": null,
         "operational_lead_status": "UNAVAILABLE_NO_AVAILABILITY_TIME"
@@ -278,7 +278,7 @@
     "ERA5_v_850hPa": -0.270465087890625,
     "instability_level": "Stable",
     "iwv_mm": 10.05,
-    "ctt_drop_rate_c_per_h": -3.71,
+    "ctt_drop_rate_c_per_h": null,
     "iwv_category": "LOW",
     "iwv_threshold_mm": 55.0,
     "iwv_pct_of_threshold": 0.183,
@@ -286,34 +286,21 @@
   },
   "satellite": {
     "himawari9": {
-      "timestamp_utc": "2026-12-11T08:40:00",
-      "timestamp_ist": "2026-12-11T14:10:00",
-      "vobl_bt_celsius": -25.26,
-      "min_bt_50km": -58.6,
-      "mean_bt_50km": -18.72,
-      "cold_pixels_count": 164,
-      "storm_detected": true,
+      "timestamp_utc": "2026-12-11T12:20:00",
+      "timestamp_ist": "2026-12-11T17:50:00",
+      "vobl_bt_celsius": 6.08,
+      "min_bt_50km": -35.48,
+      "mean_bt_50km": 4.48,
+      "cold_pixels_count": 0,
+      "storm_detected": false,
       "alert_level": "GREEN",
-      "nearest_pixel_dist_km": 3.76,
+      "nearest_pixel_dist_km": null,
       "threshold_celsius": -40.0,
-      "bt_trend_1h": -3.71,
+      "bt_trend_1h": null,
       "data_source": "Himawari-9 Band 13 (10.4\u00b5m) via NOAA AWS S3",
       "available": true
     },
     "history": [
-      {
-        "timestamp_utc": "2026-12-10T07:00:00",
-        "timestamp_ist": "2026-12-10T12:30:00",
-        "vobl_bt_celsius": 25.79,
-        "min_bt_50km": -17.01,
-        "mean_bt_50km": 22.64,
-        "cold_pixels_count": 0,
-        "storm_detected": false,
-        "nearest_pixel_dist_km": null,
-        "threshold_celsius": -40.0,
-        "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
-        "bt_trend_1h": -1.5
-      },
       {
         "timestamp_utc": "2026-12-10T11:30:00",
         "timestamp_ist": "2026-12-10T17:00:00",
@@ -378,6 +365,19 @@
         "threshold_celsius": -40.0,
         "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
         "bt_trend_1h": -3.71
+      },
+      {
+        "timestamp_utc": "2026-12-11T12:20:00",
+        "timestamp_ist": "2026-12-11T17:50:00",
+        "vobl_bt_celsius": 6.08,
+        "min_bt_50km": -35.48,
+        "mean_bt_50km": 4.48,
+        "cold_pixels_count": 0,
+        "storm_detected": false,
+        "nearest_pixel_dist_km": null,
+        "threshold_celsius": -40.0,
+        "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
+        "bt_trend_1h": null
       }
     ]
   },
@@ -404,7 +404,7 @@
     "monsoon_regime": "NEUTRAL",
     "regime_thresh_factor": 1.0,
     "peak_window_ist": "1300\u20131800 IST",
-    "computed_at": "2026-12-11 14:17 IST"
+    "computed_at": "2026-12-11 17:56 IST"
   },
   "multiday_outlook": [
     {
@@ -526,7 +526,7 @@
       }
     ],
     "data_file": "data/blr_terrain.json",
-    "computed_at": "2026-12-11 14:17 IST"
+    "computed_at": "2026-12-11 17:56 IST"
   },
   "hazard_summary": {
     "cloudburst": {
@@ -605,7 +605,7 @@
     "query_cape": 0.0,
     "query_ki": -17.11,
     "query_li": 12.0,
-    "computed_at": "2026-12-11 14:17 IST"
+    "computed_at": "2026-12-11 17:56 IST"
   },
   "airport_impact": {
     "total_departures_today": 143,
@@ -647,7 +647,7 @@
         "impact_pct": 0.0
       }
     ],
-    "computed_at": "2026-12-11 14:17 IST"
+    "computed_at": "2026-12-11 17:56 IST"
   },
   "synoptic_regime": {
     "regime_id": "R1",
@@ -660,7 +660,7 @@
     "ki_used": -17.11,
     "t2m_c": 23.2,
     "month": 12,
-    "computed_at": "2026-12-11 14:17 IST"
+    "computed_at": "2026-12-11 17:56 IST"
   },
   "verification": {
     "pod": 0.0,
@@ -814,7 +814,7 @@
         "wet_bulb_potential_temp"
       ],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-11 13:37 IST"
+      "computed_at": "2026-12-11 14:17 IST"
     },
     "1": {
       "slot": 1,
@@ -928,7 +928,7 @@
         "wet_bulb_potential_temp"
       ],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-11 13:37 IST"
+      "computed_at": "2026-12-11 14:17 IST"
     },
     "2": {
       "slot": 2,
@@ -1042,7 +1042,7 @@
         "wet_bulb_potential_temp"
       ],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-11 13:37 IST"
+      "computed_at": "2026-12-11 14:17 IST"
     },
     "3": {
       "slot": 3,
@@ -1127,45 +1127,45 @@
       ],
       "defaulted_features_excluded": [],
       "note": "Drivers exclude inputs that are fixed constants at live inference (no live station-observation source); they are not explanatory.",
-      "computed_at": "2026-12-11 13:37 IST"
+      "computed_at": "2026-12-11 14:17 IST"
     }
   },
   "metar": {
     "station": "VOBL",
-    "obs_time": "2026-12-11T08:30:00.000Z",
-    "temp_c": 27,
+    "obs_time": "2026-12-11T12:00:00.000Z",
+    "temp_c": 26,
     "dewpoint_c": 8,
-    "rh_pct": 30.1,
-    "wind_dir": 90,
-    "wind_speed_kt": 8,
+    "rh_pct": 31.9,
+    "wind_dir": 60,
+    "wind_speed_kt": 6,
     "wind_gust_kt": null,
-    "visibility_sm": "6+",
-    "visibility_km": 9.7,
-    "altimeter_hpa": 1017,
-    "flight_category": "VFR",
+    "visibility_sm": 4.97,
+    "visibility_km": 8.0,
+    "altimeter_hpa": 1016,
+    "flight_category": "MVFR",
     "wx_string": "",
     "sky_cover": [],
     "thunderstorm_present": false,
-    "raw": "METAR VOBL 110830Z 09008KT CAVOK 27/08 Q1017 NOSIG",
-    "fetched_utc": "2026-12-11T08:47:51Z"
+    "raw": "METAR VOBL 111200Z 06006KT 8000 NSC 26/08 Q1016 NOSIG",
+    "fetched_utc": "2026-12-11T12:26:05Z"
   },
   "sigmet_bulletin": null,
   "pipeline_health": {
-    "generated_at_utc": "2026-12-11T08:47:53Z",
-    "generated_at_ist": "2026-12-11 14:17 IST",
+    "generated_at_utc": "2026-12-11T12:26:07Z",
+    "generated_at_ist": "2026-12-11 17:56 IST",
     "components": {
       "gfs": {
         "status": "OK",
         "cycle": "2026-12-11 00Z f012",
-        "fetched_utc": "2026-12-11 08:42",
+        "fetched_utc": "2026-12-11 12:21",
         "staleness": "FRESH",
         "rows": 1
       },
       "himawari9": {
         "status": "OK",
-        "timestamp_utc": "2026-12-11T08:40:00",
-        "storm_detected": true,
-        "min_bt_50km": -58.6,
+        "timestamp_utc": "2026-12-11T12:20:00",
+        "storm_detected": false,
+        "min_bt_50km": -35.48,
         "staleness": "UNKNOWN"
       },
       "upper_air": {
